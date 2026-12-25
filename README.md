@@ -1,12 +1,10 @@
 # nvim-config
 
+> [!IMPORTANT]
+> This repository is archived. The configuration and its history moved to
+> [r-okm/dotfiles](https://github.com/r-okm/dotfiles/tree/main/src/private_dot_config/nvim).
+
 Personal Neovim configuration files.
-
-## Installation
-
-```bash
-git clone https://github.com/r-okm/nvim-config ~/.config/nvim
-```
 
 ## Directory Structure
 
